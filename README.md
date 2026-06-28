@@ -74,14 +74,6 @@ I'm an **AI Engineer** with 2 years of experience building production-grade **ag
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Akhil-Mujam&theme=darkhub&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 <p align="center">
